@@ -1,7 +1,7 @@
 ---
 title: "Books"
 listing:
-  contents: books
+  contents: Books
   type: default
   sort:
     - "title asc"
