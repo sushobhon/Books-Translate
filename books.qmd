@@ -1,0 +1,15 @@
+---
+title: "Books"
+listing:
+  contents: books
+  type: default
+  sort:
+    - "title asc"
+  categories: numbered
+  sort-ui: true
+  filter-ui: true
+page-layout: full
+title-block-banner: false
+resources:
+  - .nojekyll
+---
